@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <TextView
+            style="@style/TitleText"
+            android:text="Hey, I'm Oliver!" />
+
+        <TextView
+            style="@style/SubText"
+            android:text="Class of 2027 · Evansville, Indiana" />
+
+        <com.google.android.material.imageview.ShapeableImageView
+            android:layout_width="120dp"
+            android:layout_height="140dp"
+            android:layout_gravity="center"
+            android:padding="1dp"
+            app:shapeAppearanceOverlay="@style/RoundedPhoto"
+            app:strokeColor="@color/line"
+            app:strokeWidth="1dp"
+            android:scaleType="centerCrop"
+            android:src="@drawable/headshot"
+            android:contentDescription="Picture of Oliver" />
+
+        <TextView
+            style="@style/BodyText"
+            android:layout_marginTop="16dp"
+            android:text="I'm a high school student at New Tech Institute and SICTC, and I'm going to the University of Southern Indiana for computer science. I got into coding in 2022 at the 4-H fair, where I made my first game in p5.js. Now I want to build tools that are cheaper and easier for people to use." />
+
+        <TextView
+            style="@style/HeaderText"
+            android:text="Tech I Use" />
+
+        <TextView
+            style="@style/BodyText"
+            android:text="• Java, Python, Bash\n• Android Studio\n• Windows, macOS, and Windows Server\n• Kali Linux, Burp Suite, Wireshark\n• Networking and working with AI" />
+
+        <TextView
+            style="@style/HeaderText"
+            android:text="Hobbies" />
+
+        <TextView
+            style="@style/BodyText"
+            android:text="• Learning how to use AI\n• Rocket League\n• Minecraft and making mods\n• Car audio\n• FIRST Robotics" />
+
+        <com.google.android.material.imageview.ShapeableImageView
+            android:layout_width="match_parent"
+            android:layout_height="200dp"
+            android:layout_marginTop="16dp"
+            android:padding="1dp"
+            android:scaleType="centerCrop"
+            android:src="@drawable/robotics"
+            app:shapeAppearanceOverlay="@style/RoundedPhoto"
+            app:strokeColor="@color/line"
+            app:strokeWidth="1dp"
+            android:contentDescription="A FIRST Robotics competition" />
+
+        <TextView
+            style="@style/SubText"
+            android:layout_marginTop="6dp"
+            android:gravity="center"
+            android:text="A FIRST Robotics competition" />
+
+    </LinearLayout>
+</ScrollView>

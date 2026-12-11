@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <TextView
+            style="@style/TitleText"
+            android:text="Mad Libs" />
+
+        <TextView
+            style="@style/SubText"
+            android:text="Fill in the words, then make a story." />
+
+        <EditText
+            android:id="@+id/nameET"
+            style="@style/InputBox"
+            android:hint="Enter a name" />
+
+        <EditText
+            android:id="@+id/adjectiveET"
+            style="@style/InputBox"
+            android:hint="Enter an adjective" />
+
+        <EditText
+            android:id="@+id/nounET"
+            style="@style/InputBox"
+            android:hint="Enter a noun" />
+
+        <EditText
+            android:id="@+id/pluralNounET"
+            style="@style/InputBox"
+            android:hint="Enter a plural noun" />
+
+        <EditText
+            android:id="@+id/verbET"
+            style="@style/InputBox"
+            android:hint="Enter a verb" />
+
+        <EditText
+            android:id="@+id/placeET"
+            style="@style/InputBox"
+            android:hint="Enter a place" />
+
+        <EditText
+            android:id="@+id/animalET"
+            style="@style/InputBox"
+            android:hint="Enter an animal" />
+
+        <EditText
+            android:id="@+id/foodET"
+            style="@style/InputBox"
+            android:hint="Enter a food" />
+
+        <Button
+            android:id="@+id/storyBTN"
+            style="@style/MainButton"
+            android:text="Make My Story" />
+
+        <TextView
+            android:id="@+id/storyTXT"
+            style="@style/BodyText"
+            android:layout_marginTop="16dp"
+            android:text="Your story will show up here." />
+
+    </LinearLayout>
+</ScrollView>

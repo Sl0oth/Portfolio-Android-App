@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/bg">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <TextView
+            style="@style/TitleText"
+            android:text="App by Oliver Head" />
+
+        <TextView
+            style="@style/HeaderText"
+            android:text="How to Play Guess the Number" />
+
+        <TextView
+            style="@style/BodyText"
+            android:text="1. The app picks a secret number from 1 to 100.\n2. Type a guess and tap Guess.\n3. The app tells you if you are too high or too low.\n4. You get 10 strikes. A wrong guess uses one strike.\n5. If you get it right you win 50 points plus 5 points for every strike you have left. Then a new round starts.\n6. If you run out of strikes it is Game Over. Tap New Game to play again.\n7. Your high score is saved, even if you close the app." />
+
+        <TextView
+            style="@style/HeaderText"
+            android:text="Sources" />
+
+        <TextView
+            style="@style/SubText"
+            android:text="Tap a link to open it in the app." />
+
+        <TextView
+            style="@style/BodyText"
+            android:layout_marginTop="14dp"
+            android:text="Bio and headshot" />
+
+        <TextView
+            android:id="@+id/siteLink"
+            style="@style/LinkText"
+            android:text="https://olivermhead.com" />
+
+        <TextView
+            style="@style/BodyText"
+            android:layout_marginTop="14dp"
+            android:text="Robotics photo (CC0, Wikimedia Commons)" />
+
+        <TextView
+            android:id="@+id/photoLink"
+            style="@style/LinkText"
+            android:text="https://commons.wikimedia.org/wiki/File:First_robotics_competition.jpg" />
+
+        <TextView
+            style="@style/BodyText"
+            android:layout_marginTop="14dp"
+            android:text="Inter font (Google Fonts)" />
+
+        <TextView
+            android:id="@+id/interLink"
+            style="@style/LinkText"
+            android:text="https://fonts.google.com/specimen/Inter" />
+
+        <TextView
+            style="@style/BodyText"
+            android:layout_marginTop="14dp"
+            android:text="Space Grotesk font (Google Fonts)" />
+
+        <TextView
+            android:id="@+id/groteskLink"
+            style="@style/LinkText"
+            android:text="https://fonts.google.com/specimen/Space+Grotesk" />
+
+        <TextView
+            style="@style/BodyText"
+            android:layout_marginTop="14dp"
+            android:text="Menu, trophy, and game over icons (Material Icons)" />
+
+        <TextView
+            android:id="@+id/iconsLink"
+            style="@style/LinkText"
+            android:text="https://fonts.google.com/icons" />
+
+        <TextView
+            style="@style/BodyText"
+            android:layout_marginTop="14dp"
+            android:text="Navigation Drawer guide" />
+
+        <TextView
+            android:id="@+id/navLink"
+            style="@style/LinkText"
+            android:text="https://developer.android.com/guide/navigation" />
+
+        <TextView
+            style="@style/BodyText"
+            android:layout_marginTop="14dp"
+            android:text="Shape drawables guide" />
+
+        <TextView
+            android:id="@+id/shapeLink"
+            style="@style/LinkText"
+            android:text="https://developer.android.com/develop/ui/views/graphics/drawables" />
+
+        <TextView
+            style="@style/BodyText"
+            android:layout_marginTop="14dp"
+            android:text="SharedPreferences guide (high score)" />
+
+        <TextView
+            android:id="@+id/prefsLink"
+            style="@style/LinkText"
+            android:text="https://developer.android.com/training/data-storage/shared-preferences" />
+
+        <TextView
+            style="@style/BodyText"
+            android:layout_marginTop="14dp"
+            android:text="WebView guide" />
+
+        <TextView
+            android:id="@+id/webLink"
+            style="@style/LinkText"
+            android:text="https://developer.android.com/develop/ui/views/layout/webapps/webview" />
+
+        <Button
+            android:id="@+id/backBTN"
+            style="@style/MainButton"
+            android:layout_marginTop="24dp"
+            android:text="Back" />
+
+    </LinearLayout>
+</ScrollView>

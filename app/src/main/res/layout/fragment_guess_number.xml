@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <TextView
+            style="@style/TitleText"
+            android:text="Guess the Number" />
+
+        <TextView
+            style="@style/SubText"
+            android:text="I'm thinking of a number from 1 to 100." />
+
+        <TextView
+            android:id="@+id/strikesTXT"
+            style="@style/StatusText"
+            android:text="Strikes: 10" />
+
+        <TextView
+            android:id="@+id/scoreTXT"
+            style="@style/StatusText"
+            android:text="Score: 0" />
+
+        <TextView
+            android:id="@+id/highScoreTXT"
+            style="@style/StatusText"
+            android:textColor="@color/blue"
+            android:text="High Score: 0" />
+
+        <EditText
+            android:id="@+id/guessET"
+            style="@style/InputBox"
+            android:hint="Your guess"
+            android:inputType="number"
+            android:maxLength="3" />
+
+        <Button
+            android:id="@+id/guessBTN"
+            style="@style/MainButton"
+            android:text="Guess" />
+
+        <Button
+            android:id="@+id/newGameBTN"
+            style="@style/MainButton"
+            android:text="New Game" />
+
+        <TextView
+            android:id="@+id/feedbackTXT"
+            style="@style/TitleText"
+            android:layout_marginTop="20dp"
+            android:gravity="center"
+            android:textSize="22sp"
+            android:text="Make your first guess!" />
+
+        <ImageView
+            android:id="@+id/resultIMG"
+            android:layout_width="120dp"
+            android:layout_height="120dp"
+            android:layout_gravity="center"
+            android:layout_marginTop="12dp"
+            android:visibility="gone"
+            android:contentDescription="Win or lose picture" />
+
+    </LinearLayout>
+</ScrollView>

@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <TextView
+            style="@style/TitleText"
+            android:text="Sci-Fi Name Generator" />
+
+        <TextView
+            style="@style/SubText"
+            android:text="Find out your name from another planet." />
+
+        <EditText
+            android:id="@+id/firstET"
+            style="@style/InputBox"
+            android:hint="First name" />
+
+        <EditText
+            android:id="@+id/lastET"
+            style="@style/InputBox"
+            android:hint="Last name" />
+
+        <EditText
+            android:id="@+id/cityET"
+            style="@style/InputBox"
+            android:hint="City you were born in" />
+
+        <EditText
+            android:id="@+id/schoolET"
+            style="@style/InputBox"
+            android:hint="School name" />
+
+        <EditText
+            android:id="@+id/petET"
+            style="@style/InputBox"
+            android:hint="Pet's name" />
+
+        <EditText
+            android:id="@+id/foodET"
+            style="@style/InputBox"
+            android:hint="Favorite food" />
+
+        <Button
+            android:id="@+id/generateBTN"
+            style="@style/MainButton"
+            android:text="Generate Name" />
+
+        <TextView
+            android:id="@+id/sifiName"
+            style="@style/HeaderText"
+            android:gravity="center"
+            android:text="Your sci-fi name will show up here." />
+
+    </LinearLayout>
+</ScrollView>

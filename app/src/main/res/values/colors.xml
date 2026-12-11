@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Same colors as olivermhead.com -->
+    <color name="bg">#1B1B1B</color>
+    <color name="panel">#242424</color>
+    <color name="line">#414141</color>
+    <color name="border">#565656</color>
+    <color name="text">#F0EFEB</color>
+    <color name="body">#C8C7C3</color>
+    <color name="muted">#AAA9A5</color>
+    <color name="blue">#7B9EFF</color>
+    <color name="blue_light">#A8BFFF</color>
+    <color name="red">#FF7B7B</color>
+</resources>
