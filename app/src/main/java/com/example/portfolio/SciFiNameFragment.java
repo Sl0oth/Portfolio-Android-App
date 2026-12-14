@@ -5,13 +5,16 @@ import android.view.LayoutInflater;
 import android.view.View;
 import android.view.ViewGroup;
 
+import java.util.Arrays;
+import java.util.Collections;
+import java.util.List;
+
 import androidx.fragment.app.Fragment;
 
 import com.example.portfolio.databinding.FragmentSciFiNameBinding;
 
 public class SciFiNameFragment extends Fragment {
     FragmentSciFiNameBinding binding;
-    int nameNumber = 0;
 
     @Override
     public View onCreateView(LayoutInflater inflater, ViewGroup container, Bundle savedInstanceState) {
@@ -34,12 +37,12 @@ public class SciFiNameFragment extends Fragment {
                 String cityTwo = city.substring(0, Math.min(2, city.length()));
                 String schoolThree = school.substring(0, Math.min(3, school.length()));
 
-                String sciFiFirst = firstTwo + lastThree;
-                String sciFiLast = cityTwo + schoolThree;
-                String sciFiOrigin = pet + favorite;
+                List<String> parts = Arrays.asList(firstTwo, lastThree, cityTwo, schoolThree, pet, favorite);
+                Collections.shuffle(parts);
 
-                nameNumber++;
-                sciFiOrigin = sciFiOrigin + "-" + nameNumber;
+                String sciFiFirst = parts.get(0) + parts.get(1);
+                String sciFiLast = parts.get(2) + parts.get(3);
+                String sciFiOrigin = parts.get(4) + parts.get(5);
 
                 binding.sifiName.setText(sciFiFirst + " " + sciFiLast
                         + " from the planet " + sciFiOrigin);

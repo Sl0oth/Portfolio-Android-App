@@ -4,9 +4,12 @@ import android.os.Bundle;
 import android.view.LayoutInflater;
 import android.view.View;
 import android.view.ViewGroup;
+import android.widget.Toast;
 
+import androidx.appcompat.app.AlertDialog;
 import androidx.fragment.app.Fragment;
 
+import com.example.portfolio.databinding.DialogStoryBinding;
 import com.example.portfolio.databinding.FragmentMadLibsBinding;
 
 public class MadLibsFragment extends Fragment {
@@ -33,7 +36,7 @@ public class MadLibsFragment extends Fragment {
 
         if (name.isEmpty() || adjective.isEmpty() || noun.isEmpty() || pluralNoun.isEmpty()
                 || verb.isEmpty() || place.isEmpty() || animal.isEmpty() || food.isEmpty()) {
-            binding.storyTXT.setText("Please fill in all the words.");
+            Toast.makeText(getContext(), "Please fill in all the words.", Toast.LENGTH_SHORT).show();
             return;
         }
 
@@ -46,6 +49,12 @@ public class MadLibsFragment extends Fragment {
                 + "On the way home " + name + " said it was the best trip ever, "
                 + "even better than going to " + place + ".";
 
-        binding.storyTXT.setText(story);
+        DialogStoryBinding popup = DialogStoryBinding.inflate(getLayoutInflater());
+        popup.storyTXT.setText(story);
+
+        AlertDialog dialog = new AlertDialog.Builder(requireContext()).setView(popup.getRoot()).create();
+        dialog.getWindow().setBackgroundDrawableResource(android.R.color.transparent);
+        popup.closeBTN.setOnClickListener(v -> dialog.dismiss());
+        dialog.show();
     }
 }

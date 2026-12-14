@@ -62,11 +62,5 @@
             style="@style/MainButton"
             android:text="Make My Story" />
 
-        <TextView
-            android:id="@+id/storyTXT"
-            style="@style/BodyText"
-            android:layout_marginTop="16dp"
-            android:text="Your story will show up here." />
-
     </LinearLayout>
 </ScrollView>
